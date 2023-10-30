@@ -1,0 +1,3 @@
+Intro page for Ora Northwind.  Little about his own lore is currently understood, but he is an ally.  Currently assigned as a Frankenstein Scientist and Aesthetic Builder, and a master of the old arcane arts of Thaumcraft 4.  Ora also streams Mon Tues Thus Fri at [his Twitch channel](https://www.twitch.tv/ora_northwind).
+
+Ora has his [very own Discord](https://discord.gg/SjGZzgb6h7), if you can even believe it.
