@@ -8,3 +8,4 @@ Current team members:
 
 Inactive team members:
 * [Ora Northwind](Ora)
+* [MiyagiFox](MiyagiFox)
